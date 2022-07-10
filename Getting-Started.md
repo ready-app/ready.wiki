@@ -2,7 +2,7 @@ This page is intended for newer/less experienced programmers who are unfamiliar 
 
 * [Requirements](https://github.com/ready-app/ready/wiki/Getting-Started#requirements)
 * [Installing Docker](https://github.com/ready-app/ready/wiki/Getting-Started#installing-docker)
-* [Installing Composer] (https://github.com/ready-app/ready/wiki/Getting-Started#installing-composer)
+* [Installing Composer](https://github.com/ready-app/ready/wiki/Getting-Started#installing-composer)
 
 # Requirements 
 * Docker 
