@@ -1,4 +1,4 @@
-This page is intended for newer/less experienced programmers who are unfamiliar with typescript, vue, PHP or coding in general. If you don't fall under this category, you can follow the readme.md to get started 
+This page is intended for less experienced programmers who are unfamiliar with typescript, vue, PHP or coding in general. If you don't fall under this category, you can follow the readme.md to get started. This guide would assume that the user has a editor/compiler such as Sublime + Ubuntu or an IDE that can run JS and PHP.
 
 * [Requirements](https://github.com/ready-app/ready/wiki/Getting-Started#requirements)
 * [Installing Docker](https://github.com/ready-app/ready/wiki/Getting-Started#installing-docker)
@@ -6,7 +6,6 @@ This page is intended for newer/less experienced programmers who are unfamiliar 
 
 # Requirements 
 * Docker 
-* IDE
 * Composer 
 
 # Installing Docker 
@@ -34,4 +33,21 @@ https://docs.docker.com/desktop/mac/install/
 Follow the below link to install Composer 
 
 https://getcomposer.org/download/
+
+# Interfacing with GitHub
+Creation of a local copy of the repository would be the next step. There are two options that fulfill it which are using Github Desktop or using command line.
+***
+GitHub Desktop
+
+Using GitHub Desktop is straight forward. Click on the link: https://desktop.github.com/ to bring you to the installation page of Desktop, once it has been installed.
+
+1. Go to the repository on the GitHub website and click on ![code](https://user-images.githubusercontent.com/102845141/179288754-ff075f1c-ddd9-4c25-8512-2a89ce5b0458.png)
+
+2. It should bring up a popup and there should be a option within it to open with GitHub desktop and then create a local directory where the repo would go 
+
+3. Once done, there should be a repository that is identical to the one found in GitHub.
+***
+GitHub CLI 
+
+
 
