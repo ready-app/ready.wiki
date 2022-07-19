@@ -1,4 +1,4 @@
-This page is intended for less experienced programmers who are unfamiliar with typescript, vue, PHP or coding in general. If you don't fall under this category, you can follow the readme.md to get started. This guide would assume that the user has a editor/compiler such as Sublime + Ubuntu or an IDE that can run JS and PHP.
+This page is intended for less experienced programmers who are unfamiliar with typescript, Vue, PHP or coding in general. If you don't fall under this category, you can follow the readme.md to get started. This guide would assume that the user has a editor/compiler such as Sublime + Ubuntu or an IDE that can run JS and PHP.
 
 * [Requirements](https://github.com/ready-app/ready/wiki/Getting-Started#requirements)
 * [Installing Docker](https://github.com/ready-app/ready/wiki/Getting-Started#installing-docker)
@@ -13,21 +13,26 @@ This page is intended for less experienced programmers who are unfamiliar with t
 Follow the below link and its respective instruction to install
 ***
 Windows 
+Requirements
+* WSL 2 
+* Hyper-V
+* Windows 10
 
 https://docs.docker.com/desktop/windows/install/
 
 ***
-Linux 
+Linux Requirements 
+* KVM
+* Ubuntu || Debian || Fedora || Arch 
 
 https://docs.docker.com/desktop/linux/install/
 
 ***
-Mac
+Mac 
 
 https://docs.docker.com/desktop/mac/install/
 
 ***
-
 
 # Installing Composer 
 Follow the below link to install Composer 
@@ -48,6 +53,8 @@ Using GitHub Desktop is straight forward. Click on the link: https://desktop.git
 3. Once done, there should be a repository that is identical to the one found in GitHub.
 ***
 GitHub CLI 
+
+
 
 
 
