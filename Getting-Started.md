@@ -1,5 +1,6 @@
 This page is intended for less experienced programmers who are unfamiliar with typescript, Vue, PHP or coding in general. If you don't fall under this category, you can follow the readme.md to get started. This guide would assume that the user has a editor/compiler such as Sublime + Ubuntu or an IDE that can run JS and PHP.
 
+**SECTIONS:**
 * [Requirements](https://github.com/ready-app/ready/wiki/Getting-Started#requirements)
 * [Installing Docker](https://github.com/ready-app/ready/wiki/Getting-Started#installing-docker)
 * [Installing Composer](https://github.com/ready-app/ready/wiki/Getting-Started#installing-composer)
