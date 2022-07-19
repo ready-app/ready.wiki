@@ -1,4 +1,4 @@
-# Sections 
+**SECTIONS:**
 * [How to give admin privileges to a User account](https://github.com/ready-app/ready/wiki/_new#debug-how-to-give-admin-privileges-to-a-user-account)
 
 
