@@ -55,7 +55,10 @@ Using GitHub Desktop is straight forward. Click on the link: https://desktop.git
 ***
 GitHub CLI 
 
+***
+# Key points
 
+You should only need to run `./bin/vendor sail up -d`  and  `./bin/vendor/sail npm run dev ` at the beginning and then run ` .bin/vendor/sail down ` at the end to close the locally hosted website. In addition, if you are facing additional issues with running the website, please see the FAQ: Operations.
 
 
 
