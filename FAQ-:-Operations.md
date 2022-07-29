@@ -14,4 +14,10 @@ In order to access the admin page, create a new instance of the terminal that is
 
 After this runs, you can go back onto the webpage and go into the javascript terminal to check if the user has admin permissions
 
-#
+# Admin Page Functionality 
+
+* Terms
+  * Manages the terms that have been assigned to the database, and it allows the admin to create, edit and delete terms.
+
+* Users
+  * Manages the users that are within the database of the website, It will give the admin a table of all the users and their information. It would also allow the admin to add or edit a user's parameters 
