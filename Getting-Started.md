@@ -62,8 +62,8 @@ You should only need to run `./bin/vendor sail up -d`  and  `./bin/vendor/sail n
 
 When submitting a pull request to Github, please make sure that you have done the following:
 * run `./vendor/bin/php-cs-fixer fix` on the terminal
-* run 'npm run eslint-fix' on the terminal 
-These two commands would correct some of the syntax within your code in addition to flag certain code to be reformatted in the proper notation 
+* run `npm run eslint-fix` on the terminal 
+These two commands would correct some of the syntax within your code in addition to flag certain code to be reformatted in the proper notation
 
 
 
