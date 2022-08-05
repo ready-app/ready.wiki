@@ -60,5 +60,10 @@ GitHub CLI
 
 You should only need to run `./bin/vendor sail up -d`  and  `./bin/vendor/sail npm run dev ` at the beginning and then run ` .bin/vendor/sail down ` at the end to close the locally hosted website. In addition, if you are facing additional issues with running the website, please see the FAQ: Operations.
 
+When submitting a pull request to Github, please make sure that you have done the following:
+* run `./vendor/bin/php-cs-fixer fix` on the terminal
+* run 'npm run eslint-fix' on the terminal 
+These two commands would correct some of the syntax within your code in addition to flag certain code to be reformatted in the proper notation 
+
 
 
